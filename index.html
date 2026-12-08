@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gazebo — Cerâmicas feitas à mão</title>
+  <meta name="description" content="Cerâmicas artesanais modeladas à mão: cachepôs da linha Home, xícaras e copinhos de café, bowls, pratos e peças de cozinha. Cada peça é única.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="nav" id="nav">
+    <a href="#" class="brand">Gazebo<span>®</span></a>
+    <nav class="nav-links">
+      <a href="#destaques">Destaques</a>
+      <a href="#colecao">Linha Home</a>
+      <a href="#loja">Loja</a>
+      <a href="#encomendas">Encomendas</a>
+    </nav>
+    <div class="nav-right">
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+    <button class="bag-btn" id="bagBtn" aria-label="Abrir sacola">
+      Sacola <span class="bag-count" id="bagCount">0</span>
+    </button>
+    </div>
+  </header>
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Menu">
+    <a href="#destaques">Destaques</a>
+    <a href="#colecao">Linha Home</a>
+    <a href="#loja">Loja</a>
+    <a href="#encomendas">Encomendas</a>
+  </nav>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-sticky">
+        <p class="hero-kicker reveal-up">Coleção Home · Café · Mesa</p>
+        <h1 class="hero-title">
+          <span class="ht-line ht-left">Feito</span>
+          <span class="ht-line ht-right"><em>à mão.</em></span>
+        </h1>
+        <figure class="media hero-media" id="heroMedia" data-label="public/produtos/xicara-love.jpg">
+          <img src="public/produtos/xicara-love.jpg" alt="Xícara Love de argila salpicada com coração rosa na alça e no fundo">
+          <figcaption class="hero-caption" id="heroCaption">Cada peça é única.<br><em>Nenhuma sai de fôrma.</em></figcaption>
+        </figure>
+        <div class="scroll-hint"><span></span>Role</div>
+      </div>
+    </section>
+
+    <!-- MANIFESTO -->
+    <section class="manifesto">
+      <p class="words" id="manifesto">
+        Nada aqui sai de uma fôrma. Cada peça é modelada à mão, ganha textura de renda, uma folha prensada, um carimbo, e vai ao forno sem a gente saber exatamente como volta. A cor muda um pouco, a forma muda um pouco. É assim que você sabe que é de verdade.
+      </p>
+    </section>
+
+    <!-- DESTAQUES COM TEXTO STICKY -->
+    <section class="feature" id="destaques">
+      <div class="feature-media-wrap">
+        <div class="feature-media">
+          <figure class="media fm active" data-step="0" data-label="public/produtos/xicara-love.jpg"><img src="public/produtos/xicara-love.jpg" alt="Xícara Love"></figure>
+          <figure class="media fm" data-step="1" data-label="public/produtos/petisqueira-queijo.jpg"><img src="public/produtos/petisqueira-queijo.jpg" alt="Petisqueira Queijo em formato de fatia de queijo"></figure>
+          <figure class="media fm" data-step="2" data-label="public/produtos/cachepo-coracao.jpg"><img src="public/produtos/cachepo-coracao.jpg" alt="Cachepô Home · Coração"></figure>
+          <div class="fm-counter"><span id="fmNum">01</span> / 03</div>
+        </div>
+      </div>
+      <div class="feature-steps">
+        <article class="step" data-step="0">
+          <figure class="media step-media" data-label="public/produtos/xicara-love.jpg"><img src="public/produtos/xicara-love.jpg" alt="Xícara Love" loading="lazy"></figure>
+          <p class="eyebrow">Café · Peça de destaque</p>
+          <h2>Um coração na alça.<br><em>Outro no fundo.</em></h2>
+          <p>A Xícara Love é de argila salpicada, com “LOVE” carimbado por fora e um coração rosa esperando no fundo. Você só vê quando o café acaba.</p>
+          <button class="btn btn-dark add-inline" data-id="xicara-love">Xícara Love · <span data-price="xicara-love"></span></button>
+        </article>
+        <article class="step" data-step="1">
+          <figure class="media step-media" data-label="public/produtos/petisqueira-queijo.jpg"><img src="public/produtos/petisqueira-queijo.jpg" alt="Petisqueira Queijo em formato de fatia de queijo" loading="lazy"></figure>
+          <p class="eyebrow">Mesa</p>
+          <h2>Uma fatia de queijo<br><em>pra servir petisco.</em></h2>
+          <p>A Petisqueira Queijo tem o formato de uma fatia de queijo: dois compartimentos triangulares, interior amarelo e bolinhas em relevo fazendo os furinhos. Um lado para as castanhas, outro para as azeitonas.</p>
+          <button class="btn btn-dark add-inline" data-id="queijo">Petisqueira Queijo · <span data-price="queijo"></span></button>
+        </article>
+        <article class="step" data-step="2">
+          <figure class="media step-media" data-label="public/produtos/cachepo-coracao.jpg"><img src="public/produtos/cachepo-coracao.jpg" alt="Cachepô Home · Coração" loading="lazy"></figure>
+          <p class="eyebrow">Linha Home</p>
+          <h2>Renda prensada<br><em>no barro.</em></h2>
+          <p>No cachepô Home · Coração, a renda floral é pressionada na argila ainda mole e o “HOME” é carimbado letra por letra. Nenhum sai com o desenho igual.</p>
+          <button class="btn btn-dark add-inline" data-id="home-coracao">Home · Coração · <span data-price="home-coracao"></span></button>
+        </article>
+      </div>
+    </section>
+
+    <!-- FAIXAS -->
+    <section class="marquee" aria-hidden="true">
+      <div class="marquee-track" id="marquee1">Cachepôs · Xícaras · Bowls · Porta-esponjas · Pratos · Tags · Cachepôs · Xícaras · Bowls ·</div>
+      <div class="marquee-track outline" id="marquee2">Cada peça é única · Cada peça é única · Cada peça é única ·</div>
+    </section>
+
+    <!-- LINHA HOME EM ROLAGEM HORIZONTAL -->
+    <section class="hscroll" id="colecao">
+      <div class="hscroll-sticky">
+        <div class="hscroll-head">
+          <p class="eyebrow">Linha Home &amp; Café</p>
+          <h2>Pra deixar<br><em>a casa com cara de casa.</em></h2>
+        </div>
+        <div class="hscroll-track" id="hTrack"></div>
+        <div class="hscroll-progress"><span id="hProgress"></span></div>
+      </div>
+    </section>
+
+    <!-- NÚMEROS -->
+    <section class="numbers">
+      <div class="num">
+        <strong data-count="100">0</strong><span>%</span>
+        <p>Feito à mão. Modelagem, textura, carimbo e esmalte, tudo peça por peça.</p>
+      </div>
+      <div class="num">
+        <strong data-count="20">0</strong><span>modelos</span>
+        <p>Entre cachepôs, xícaras, tigelas, pratos, travessas e acessórios. E cada unidade sai um pouco diferente.</p>
+      </div>
+      <div class="num">
+        <strong data-count="4">0</strong><span>linhas</span>
+        <p>Home, Café, Mesa e Cozinha. Peças que conversam entre si na mesma prateleira.</p>
+      </div>
+    </section>
+
+    <!-- COMO É FEITO -->
+    <section class="process" id="processo">
+      <div class="process-head">
+        <p class="eyebrow">Como é feito</p>
+        <h2>Devagar,<br><em>de propósito.</em></h2>
+      </div>
+      <ol class="process-list" id="processList">
+        <span class="process-line"><span id="processFill"></span></span>
+        <li>
+          <span class="p-n">01</span>
+          <div><h3>Modelar</h3><p>A argila é trabalhada na mão, sem molde. Rosas, folhas, casinhas e passarinhos nascem um a um.</p></div>
+          <figure class="media p-media" data-label="public/produtos/xicara-love.jpg"><img src="public/produtos/xicara-love.jpg" alt="Xícara com alça de coração modelada à mão"></figure>
+        </li>
+        <li>
+          <span class="p-n">02</span>
+          <div><h3>Texturizar</h3><p>Renda, galhos e folhas são prensados no barro ainda mole. A textura fica gravada para sempre.</p></div>
+          <figure class="media p-media" data-label="public/produtos/cachepo-coracao.jpg"><img src="public/produtos/cachepo-coracao.jpg" alt="Coração com textura de renda"></figure>
+        </li>
+        <li>
+          <span class="p-n">03</span>
+          <div><h3>Carimbar</h3><p>HOME, COFFEE, LOVE, MEU CAFÉ. As palavras são carimbadas letra por letra, por isso nunca ficam perfeitamente alinhadas.</p></div>
+          <figure class="media p-media" data-label="public/produtos/meu-teu-cafe.jpg"><img src="public/produtos/meu-teu-cafe.jpg" alt="Copinhos Meu Café e Teu Café"></figure>
+        </li>
+        <li>
+          <span class="p-n">04</span>
+          <div><h3>Esmaltar e queimar</h3><p>Branco rústico por fora, turquesa, vinho ou amarelo por dentro. O forno decide o resto.</p></div>
+          <figure class="media p-media" data-label="public/produtos/cachepo-essencial.jpg"><img src="public/produtos/cachepo-essencial.jpg" alt="Cachepô com interior turquesa"></figure>
+        </li>
+      </ol>
+    </section>
+
+    <!-- LOJA -->
+    <section class="shop" id="loja">
+      <div class="shop-head">
+        <h2>Loja</h2>
+        <div class="filters" id="filters">
+          <button class="active" data-f="todos">Todos</button>
+          <button data-f="home">Home</button>
+          <button data-f="cafe">Café</button>
+          <button data-f="mesa">Mesa</button>
+          <button data-f="cozinha">Cozinha</button>
+          <button data-f="acessorios">Acessórios</button>
+        </div>
+      </div>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <!-- ENCOMENDAS -->
+    <section class="cta" id="encomendas">
+      <figure class="media cta-media" data-label="public/produtos/tags-home.jpg"><img src="public/produtos/tags-home.jpg" alt=""></figure>
+      <div class="cta-inner">
+        <h2 class="cta-title">Quer uma peça<br><em>só sua?</em></h2>
+        <p>Encomendas e peças personalizadas sob consulta. Um nome no carimbo, uma cor por dentro, um presente que ninguém mais vai ter.</p>
+        <a class="btn btn-light" id="waLink" href="#" target="_blank" rel="noopener">Conversar pelo WhatsApp</a>
+        <p class="ig-line">Mais peças e bastidores no <a href="https://www.instagram.com/tarycialuchtenberg/" target="_blank" rel="noopener">@tarycialuchtenberg</a></p>
+        <form class="news" id="news">
+          <input type="email" required placeholder="seu@email.com" aria-label="E-mail">
+          <button type="submit">Avise das novidades</button>
+        </form>
+        <p class="news-ok" id="newsOk" hidden>Pronto. Você fica sabendo das peças novas primeiro.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-big">Gazebo</div>
+    <div class="footer-cols">
+      <div><h4>Ateliê</h4><p>Cerâmicas feitas à mão.<br>Cada peça é única, com pequenas variações de forma e cor.</p></div>
+      <div><h4>Loja</h4><a href="#loja">Todas as peças</a><a href="#encomendas">Encomendas</a><a href="#">Cuidados com a peça</a><a href="#">Trocas e envio</a></div>
+      <div><h4>Contato</h4><a href="#" id="igLink">Instagram</a><a href="#" class="wa">WhatsApp</a></div>
+    </div>
+    <p class="footer-legal">© 2026 Gazebo Cerâmica. Peças feitas à mão: variações de forma e cor fazem parte do processo, não são defeitos.</p>
+  </footer>
+
+  <!-- SACOLA -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="drawer" aria-label="Sacola">
+    <div class="drawer-head">
+      <h3>Sacola</h3>
+      <button id="closeBag" aria-label="Fechar">Fechar</button>
+    </div>
+    <div class="ship" id="ship"><p id="shipText"></p><div class="ship-bar"><span id="shipBar"></span></div></div>
+    <ul class="bag-list" id="bagList"></ul>
+    <div class="drawer-foot">
+      <div class="total"><span>Subtotal</span><strong id="bagTotal">R$ 0</strong></div>
+      <button class="btn btn-clay btn-block" id="checkout">Finalizar pedido pelo WhatsApp</button>
+      <p class="small">Você confirma o pedido, o frete e o pagamento direto com o ateliê.</p>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
